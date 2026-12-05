@@ -9,6 +9,7 @@ Clientes consultam as quadras e reservam horários sem precisar criar conta. Pro
 > Prof. Igor Muzetti Pereira
 
 🌐 **Aplicação publicada:** https://batebola-ufop.github.io/BateBola/
+📄 **Relatório final:** [docs/relatorio-final.md](docs/relatorio-final.md) · **Toda a documentação:** [docs/](docs/README.md)
 
 ---
 
@@ -16,13 +17,14 @@ Clientes consultam as quadras e reservam horários sem precisar criar conta. Pro
 
 | Parte | Situação |
 |---|---|
-| Telas do cliente: quadras, horários livres, reserva e confirmação | Prontas |
-| Painel do proprietário: cadastrar, editar, desativar e horários de funcionamento | Pronto |
+| Telas do cliente: quadras, horários livres, reserva e confirmação | Prontas, ligadas ao Supabase |
+| Login do proprietário e área restrita | Pronto |
+| Painel do proprietário: cadastrar, editar, desativar e horários de funcionamento | Pronto, ligado ao Supabase |
+| Agendamentos com filtros, relatório por período e exportação em CSV | Pronto |
+| Visão geral, detalhes do agendamento e “Adicionar ao Google Agenda” | Pronto |
 | Banco no Supabase: tabelas, regras de acesso (RLS) e funções de reserva e de horários livres | Pronto |
-| Ligação das telas ao Supabase | Em andamento: as telas ainda usam [dados simulados](docs/dados-simulados.md) |
-| Login do proprietário, lista de agendamentos e relatório por período | Em andamento |
 
-O rodapé da aplicação mostra a versão e o commit publicados (por exemplo `Versão 1.0.0 (a1b2c3d)`), para conferir o que está no ar.
+O rodapé da aplicação mostra a versão e o commit publicados (por exemplo `Versão 1.3.0 (a1b2c3d)`), para conferir o que está no ar.
 
 ---
 
