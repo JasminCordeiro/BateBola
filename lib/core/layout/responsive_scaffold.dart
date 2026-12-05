@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_colors.dart';
 import '../theme/app_spacing.dart';
+import '../theme/app_typography.dart';
 import '../versao.dart';
 import 'breakpoints.dart';
 
@@ -59,9 +60,13 @@ class ResponsiveScaffold extends StatelessWidget {
                   ),
             title: InkWell(
               onTap: () => context.go(homePath),
-              child: const Text(
-                'BateBola',
-                style: TextStyle(fontWeight: FontWeight.w700),
+              child: const Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(Icons.sports_tennis, color: AppColors.ball),
+                  SizedBox(width: AppSpacing.sm),
+                  Text('BateBola', style: AppTypography.logo),
+                ],
               ),
             ),
             actions: isDesktop
@@ -140,7 +145,7 @@ class _TopNavButton extends StatelessWidget {
       onPressed: onPressed,
       style: TextButton.styleFrom(
         foregroundColor: selected ? AppColors.primary : AppColors.textSecondary,
-        textStyle: TextStyle(
+        textStyle: AppTypography.textTheme.labelLarge?.copyWith(
           fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
         ),
       ),
